@@ -1,10 +1,13 @@
 [TOC]
-### <select>标签
+
+### select标签
   * 获取选项值的时候 dom.selectedOptions[0]不兼容，应该用dom.options[dom.selectIndex]获取到对象
-### <img>标签
+
+### img标签
   * src为空的时候，display设置为none
   * 标签内最好添加 onerror=''  错误监听，不然可能引发全局异常
-### <input>标签
+
+### input标签
   * 在禁止用户编辑的时候，设置readonly="readonly",不要用disabled
   * type为file的时候，如果display设置为none会导致某些机器无法正常使用，所以通过透明度来隐藏<div style="opacity:0;"><input /></div>
 
