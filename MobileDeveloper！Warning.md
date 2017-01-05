@@ -136,7 +136,7 @@ background: -webkit-radial-gradient(50% 50%,circle,rgba(255,255,255,1),rgba(255,
 ```javascript
 var inter = "https://m.pre.nonobank.com/nono-web/weixinLoan/login";
 
-var msg = 'request=c&a=data%3aimage%2fpng%3bbase64%2c';
+var msg = 'image=data%3aimage%2fpng%3bbase64%2c';// image内为一个进行了urlEncode的BASE64图片代码
 var settings =
 {
  	type: "POST",
@@ -147,7 +147,7 @@ var settings =
 $.ajax(settings);
 //在chrome内查看消息参数时，被解析为 image:data:image/png;base64
 
-var msg2 =  {request:{a:"data%3aimage%2fpng%3bbase64%2c",b:"test"} };
+var msg2 =  {image:"data%3aimage%2fpng%3bbase64%2c" };
 var settings2 =
 {
  	type: "POST",
