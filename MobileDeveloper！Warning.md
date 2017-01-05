@@ -130,3 +130,35 @@ background: -webkit-radial-gradient(50% 50%,circle,rgba(255,255,255,1),rgba(255,
 	 background-color: #0ae;
 	 background-image: -webkit-gradient(linear, 0 0, 0 100%, color-stop(.5, rgba(255, 255, 255, .2)), color-stop(.5, transparent), to(transparent));
 ```
+
+### ajax网络请求
+  * 在调用ajax请求时，msg为字符串和msg为object，结果不同，代码如下：  
+```javascript
+var inter = "https://m.pre.nonobank.com/nono-web/weixinLoan/login";
+
+var msg = 'request=c&a=data%3aimage%2fpng%3bbase64%2c';
+var settings =
+{
+ 	type: "POST",
+	data: msg,
+	async: true,
+	url:inter,
+};
+$.ajax(settings);
+//在chrome内查看消息参数时，被解析为 image:data:image/png;base64
+
+var msg2 =  {request:{a:"data%3aimage%2fpng%3bbase64%2c",b:"test"} };
+var settings2 =
+{
+ 	type: "POST",
+	data: msg2,
+	async: true,
+	url:inter,
+};
+$.ajax(settings2);
+//在chrome内查看消息参数时，被解析为 image:data%3aimage%2fpng%3bbase64%2c
+
+```
+  * 可见在以对象传递给msg的时候，不会对里面的参数进行urldecode，而以string传递的时候则会进行一次urldecode
+  * 所以在服务端收到消息的时候，建议都进行一次urldecode比较安全
+
