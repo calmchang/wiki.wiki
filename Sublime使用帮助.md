@@ -44,4 +44,5 @@
 
 ### 快捷键
 * ctrl+shift+w ： 在选中的文本两端增加标签
+* ![](https://raw.githubusercontent.com/calmchang/wiki/master/sublime/selectTextTag.gif)
 	  
