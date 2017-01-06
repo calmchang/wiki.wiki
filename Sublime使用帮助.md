@@ -9,7 +9,7 @@
 * 安装 package control
 * 安装方式可参考： `https://packagecontrol.io/installation`
 * 按 `ctrl + ~` 然后将以上网站内的代码（import....)贴到命令行内执行
-* ![](sublime/packagecontrol.png)
+* ![](https://raw.githubusercontent.com/calmchang/wiki/master/sublime/packagecontrol.png)
   * `command + shift + P` 打开插件控制中心
   * 输入 `install package` 然后 `回车` 进入了插件中心
   * 输入需要安装的插件的名字（或者关键字），选中需要的插件 `回车`
@@ -17,17 +17,17 @@
 
 ### 插件介绍
 * BracketHighlighter : 解决很多代码层叠的情况下快速定位代码属于哪个代码块，安装后鼠标点到的 JS/HTML/CSS 任何部分，会在左侧行数提示这里显示该代码属于哪个代码块内。
-        * ![](sublime/BracketHighlighter.png)
+        * ![](https://raw.githubusercontent.com/calmchang/wiki/master/sublime/BracketHighlighter.png)
 * All Autocomplete : 负责补全CSS
 * SublimeCodeIntel ：全功能代码补全（HTML/JS）
 * DocBlockr :自动生成注释的插件，当输入` /** ` `回车` 后会自动生成注释片段
-        * ![](sublime/DocBlockr.png)
+        * ![](https://raw.githubusercontent.com/calmchang/wiki/master/sublime/DocBlockr.png)
 * Autoprefixer : CSS自动补全兼容前缀（一般不使用）
 * HTML-CSS-JS Prettify: 格式化代码，安装后选中需要格式化的代码段或者全选，然后按`command + shift + H` 就可以格式化代码。
 * AutoFileName : 在输入文件路径的时候，会出现补全提示。
-        * ![](sublime/autoFileName.png)
+        * ![](https://raw.githubusercontent.com/calmchang/wiki/master/sublime/autoFileName.png)
 * sublimeLinter :代码检错工具，安装方法如下：
-	* ![](sublime/sublimeLinter1.png)  
+	* ![](https://raw.githubusercontent.com/calmchang/wiki/master/sublime/sublimeLinter1.png)  
 	* 1、安装 SublimeLinter
 	* 2、安装 SublimeLinter-jshint
 	* 3、打开mac终端安装jshint，npm install jshint -g
